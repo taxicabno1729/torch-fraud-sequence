@@ -1,0 +1,86 @@
+{
+  "model": "torch_gru",
+  "torchscript": "artifacts/gru_torchscript.pt",
+  "torchscript_exported": true,
+  "features": {
+    "numeric": [
+      "prior_n_log",
+      "prior_amount_mean_log",
+      "amount_vs_prior",
+      "prior_foreign_rate",
+      "prior_declined_rate",
+      "prior_new_device_rate",
+      "secs_since_prev_log",
+      "prior_events_24h_log",
+      "amount_log",
+      "hour_sin",
+      "hour_cos",
+      "is_night",
+      "is_new_device",
+      "is_declined",
+      "is_foreign"
+    ],
+    "categorical": [
+      "channel",
+      "category"
+    ]
+  },
+  "vocab": {
+    "channel": {
+      "card_present": 1,
+      "mobile": 2,
+      "online": 3
+    },
+    "category": {
+      "digital": 1,
+      "electronics": 2,
+      "gaming": 3,
+      "grocery": 4,
+      "travel": 5,
+      "utilities": 6
+    }
+  },
+  "scaler": {
+    "mean": {
+      "prior_n_log": 2.5699534667298365,
+      "prior_amount_mean_log": 3.7087877401564247,
+      "amount_vs_prior": 0.005135244668355331,
+      "prior_foreign_rate": 0.09713549644737009,
+      "prior_declined_rate": 0.06847567043631764,
+      "prior_new_device_rate": 0.0864607359732882,
+      "secs_since_prev_log": 10.214702179047519,
+      "prior_events_24h_log": 0.6118274507062342,
+      "amount_log": 3.834748996315381,
+      "hour_sin": -0.24636567847926397,
+      "hour_cos": -0.4153278246718119,
+      "is_night": 0.08135279233688776,
+      "is_new_device": 0.09280679559009579,
+      "is_declined": 0.0762018796313031,
+      "is_foreign": 0.10417043195373216
+    },
+    "std": {
+      "prior_n_log": 0.8747742439652554,
+      "prior_amount_mean_log": 0.742846240195618,
+      "amount_vs_prior": 0.922451168938707,
+      "prior_foreign_rate": 0.11616609117761714,
+      "prior_declined_rate": 0.09841052627154383,
+      "prior_new_device_rate": 0.10489337763042261,
+      "secs_since_prev_log": 2.372577701304125,
+      "prior_events_24h_log": 0.5133635959269068,
+      "amount_log": 0.8851982088745356,
+      "hour_sin": 0.6486089173802967,
+      "hour_cos": 0.5883138812025364,
+      "is_night": 0.2733761429164568,
+      "is_new_device": 0.2901614968985271,
+      "is_declined": 0.2653208494859752,
+      "is_foreign": 0.30548151017746555
+    }
+  },
+  "max_len": 48,
+  "thresholds": {
+    "f1": 0.232705,
+    "precision_floor": 0.914198,
+    "capacity": 0.82838
+  },
+  "notes": "vocab/scaler fitted on train split only; thresholds chosen on validation"
+}
