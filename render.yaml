@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: torch-fraud-sequence
+    env: docker
+    repo: https://github.com/taxicabno1729/torch-fraud-sequence
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: ./
+    plan: free
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+    healthCheckPath: /health
+    autoDeploy: true
