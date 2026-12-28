@@ -11,6 +11,13 @@ a fully synthetic, reproducible dataset.
 > where the baselines fail; they are **not** evidence of real-world fraud
 > performance.
 
+## Live demo
+
+- **Swagger UI:** https://torch-fraud-sequence.onrender.com/docs
+- **Health:** https://torch-fraud-sequence.onrender.com/health
+
+`POST /score` accepts an event sequence. Hosted on Render's free plan; the service sleeps when idle (first load 30–60 s) and there is no root page — use `/docs`.
+
 ## Task and protocol
 
 - **Unit:** one account = a sequence of 15–48 payment events; label
